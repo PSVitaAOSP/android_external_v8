@@ -36,9 +36,6 @@ cc_defaults {
         "-Wno-unused-parameter",
         "-Wno-unused-private-field",
         "-Wno-sign-compare",
-        // BitField<Enum>::kMax is an out-of-range enum constant; an error by
-        // default since clang 16, still switchable in clang 19.
-        "-Wno-enum-constexpr-conversion",
         "-Wno-missing-field-initializers",
         "-Wno-ignored-qualifiers",
         "-Wno-undefined-var-template",
